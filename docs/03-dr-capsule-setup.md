@@ -64,3 +64,5 @@ satellite-installer \
   --foreman-proxy-oauth-consumer-key "<OAUTH_CONSUMER_KEY>" \
   --foreman-proxy-oauth-consumer-secret "<OAUTH_CONSUMER_SECRET>"
 ```
+Verification: The installer finishes with ```Success! Capsule is running at https://<capsule_fqdn>:9090``` 
+Finally, go to Infrastructure > Capsules in the Satellite GUI and assign your DR Lifecycle Environments (e.g., DR-Prod) to the Capsule.
